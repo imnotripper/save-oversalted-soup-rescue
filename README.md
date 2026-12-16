@@ -4,12 +4,18 @@
 
 # Save the Oversalted Soup
 
-A 20-minute rescue plan for a full pot of oversalted vegetable soup:
-dilution first (the only true salt cut), unsalted bulk to restore body,
-and an acid-sweet finish to rebalance perception. Total hands-on plus
-simmer time is about 14 minutes, inside the guests-in-20 limit.
+A 20-minute rescue for a full pot of oversalted vegetable soup, built on
+the one move that actually removes salt: dilution. One litre of broth is
+ladled out and frozen for later cooking (nothing wasted), replaced with
+hot water, then peas, potato and red lentils rebuild the body while a
+lemon-and-sugar finish rebalances the taste. Hands-on plus simmer time
+is about 14 minutes, leaving slack before the guests arrive.
 
-`main.py` validates the 120-word / 780-character gates and writes the
-plan to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+`main.py` validates the 120-word / 780-character gates, the numbered
+steps and the why-line, then writes the plan to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+
+Candidate generation and the blind order-swap duel are in
+[CANDIDATES.md](CANDIDATES.md).
 
 Bounty: https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e
